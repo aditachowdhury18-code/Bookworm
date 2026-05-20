@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #1f1f1f;
+    color: white;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: #2f2f2f;
+}
+
+/* NAVBAR */
+
+.navbar{
+    width: 100%;
+    height: 70px;
+
+    background: #d9d9d9;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 20px;
+}
+
+.logo img{
+    width: 45px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #1f1f74;
+    font-size: 14px;
+}
+
+.search-box{
+    flex: 1;
+    padding: 0 20px;
+}
+
+.search-box input{
+    width: 100%;
+    max-width: 350px;
+
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 5px;
+
+    outline: none;
+}
+
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-right a{
+    text-decoration: none;
+    color: #1f1f74;
+    font-size: 14px;
+}
+
+.download-btn{
+    background: #05056e;
+    color: white;
+
+    border: none;
+    padding: 10px 20px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+}
+
+.profile img{
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* BANNER */
+
+.banner{
+    width: 100%;
+    padding: 20px;
+}
+
+.banner-content{
+    width: 100%;
+    height: 230px;
+
+    border-radius: 5px;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.45),
+    rgba(0,0,0,0.45)),
+    url('Gemini_Generated_Image_r7am78r7am78r7am\ 1.png');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 30px;
+}
+
+.book-cover img{
+    width: 110px;
+    height: 160px;
+
+    object-fit: cover;
+
+    border-radius: 5px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+
+
+
+
+
+.banner-text button{
+    margin-top: 20px;
+
+    background: white;
+    color: black;
+
+    border: none;
+
+    padding: 10px 25px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* STORIES */
+
+.story-section{
+    padding: 10px 20px 25px;
+}
+
+.story-section h2{
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.story-row{
+    display: flex;
+    gap: 43px;
+
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.story-row::-webkit-scrollbar{
+    display: none;
+}
+
+.story-card{
+    min-width: 120px;
+    transition: 0.3s;
+}
+
+.story-card img{
+    width: 141px;
+    height:210px;
+
+    object-fit: cover;
+
+    border-radius: 3px;
+}
+
+.story-card:hover{
+    transform: scale(1.05);
+}
+
+.last-section{
+    padding-bottom: 50px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px){
+
+    .navbar{
+        flex-wrap: wrap;
+        height: auto;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .search-box{
+        order: 3;
+        width: 100%;
+        padding: 0;
+    }
+
+    .banner-content{
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+
+    .banner-text{
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+}
